@@ -1,0 +1,7 @@
+Company,Sector,Current_Price,Target_Price,Market_Mood
+Tesla,Auto,240.5,280.0,Positive
+Apple,Tech,185.2,210.0,Positive
+Reliance,Energy,2950.0,3200.0,Neutral
+Zomato,Food-Tech,150.1,180.0,Negative
+Microsoft,Tech,420.0,450.0,Positive
+Google,Tech,145.0,160.0,Neutral
